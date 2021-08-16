@@ -6,7 +6,7 @@
     >  [OrangeFox](https://github.com/ymdzq/OFRP-device_xiaomi_bomb/releases)或TWRP Recovery 镜像  
 4. 在Bootloader下刷入TWRP或者OrangeFox
 5. 重启至Recovery模式，若Data分区已加密则应该格式化Data分区，若未加密只需清除/data而无需清除/data/media
-6. 依次刷入PixelExperience Plus 11，Magisk （底包为**MIUI开发版**还需再刷入miui-developing-version-boot-with-magisk.img至Boot分区）
+6. 依次刷入PixelExperience Plus 11，（底包为**MIUI开发版**还需再刷入miui-developing-version-boot-with-magisk.img至Boot分区）
 
 # 正常工作
 指纹、VoLTE、亮度、WiFi、3.5mm耳机孔、5G SA、收发短信、通话
