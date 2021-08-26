@@ -1,4 +1,8 @@
-# 安装步骤
+# 专为 Redmi 10X 5G 打造的 PixelExperience Plus 11
+
+***
+
+## 安装步骤
 1. 首先通过小米官方[解锁设备](https://www.miui.com/unlock/)
 2. 在[MIUI官网](https://www.miui.com/download-366.html#543)下载最新**稳定版**卡刷包并刷入
 3. 下载以下文件
@@ -10,14 +14,14 @@
 6. 直接刷入PixelExperience Plus 11刷机包（底包为**MIUI开发版**还需再刷入miui-developing-version-boot-with-magisk.img至Boot分区） 
 7. 重启手机，纵享丝滑！
 
-# 正常工作
+## 正常工作
 指纹（支持息屏指纹）、VoLTE、亮度、WiFi、3.5mm耳机孔、5G SA、收发短信、通话、蓝牙耳机
 
-# 已知问题
+##  已知问题
 * 蓝牙地址不正确
 * 相机后置摄像头最高像素12MP
 * TEE无法正常工作，不支持支付宝、微信指纹和人脸识别
-* 5G网络下无法使用VoLTE
+* 5G网络下不能开启VoLTE，否则会出现无法打电话、发短信的情况
 
-# 注意
+## 注意
 默认桌面为[Lawnchair](https://github.com/LawnchairLauncher/lawnchair)
