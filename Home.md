@@ -21,7 +21,6 @@
 * 蓝牙地址不正确
 * 相机后置摄像头最高像素12MP且后置摄像头录像模式噪点严重
 * TEE无法正常工作，不支持支付宝、微信指纹和人脸识别
-* 5G网络下不能开启VoLTE，否则会出现无法打电话、发短信的情况
 
 ## 注意事项
 * 默认桌面为[Lawnchair](https://github.com/LawnchairLauncher/lawnchair) 
