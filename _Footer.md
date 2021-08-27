@@ -1,1 +1,1 @@
-Contact me with QQ:  **1062256455** or Email:  xiao-xjle@qq.com
+If you like my ROM, don't forget to [sponsor](https://gitee.com/xjl12/sponsor) me
