@@ -21,6 +21,7 @@
 * 蓝牙地址不正确
 * 相机后置摄像头最高像素12MP且后置摄像头录像模式噪点严重
 * TEE无法正常工作，不支持支付宝、微信指纹和人脸识别
+* 系统自带屏幕录屏工作不正常
 
 ## 注意事项
 * 默认桌面为[Lawnchair](https://github.com/LawnchairLauncher/lawnchair) 
