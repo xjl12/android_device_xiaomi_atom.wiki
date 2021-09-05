@@ -14,7 +14,7 @@
    > fastboot --disable-verity --disable-verification flash vbmeta vbmeta.img
 5. 重启至Recovery模式，若Data分区已加密则应该格式化Data分区，若未加密只需清除/data而无需清除/data/media
 6. 直接刷入PixelExperience Plus 11刷机包（底包为**MIUI开发版**还需再刷入miui-dev-permissive-boot.img至Boot分区） 
-7. （可选）修改vendor分区文件或以其他方式禁用Data分区加密
+7. 修改vendor分区文件或以其他方式**禁用Data分区加密**
 8. 重启手机，纵享丝滑！
 
 ## 升级步骤
@@ -37,4 +37,5 @@
 * 若当前网络受限，建议开机设置时不要连接Wifi，选择在离线状态下完成设置
 * 本系统为userdebug版，adb默认打开且无需验证，电脑通过adb root命令即可获取root权限
 * 若反复重启卡Redmi，请在Bootloader下禁用vbmeta验证
+* 若反复重启进Recovery，请禁用Data分区强制加密
 * 若发现WiFi等无法使用，建议使用OrangeFox刷入，开发板底包还请将miui-dev-permissive-boot.img刷写至Boot分区
