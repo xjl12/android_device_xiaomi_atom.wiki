@@ -1,1 +1,1 @@
-如果你喜欢我的系统，不要忘了来[捐赠](https://gitee.com/xjl12/sponsor)我哦！
+如果你喜欢我的系统，不要忘了[捐赠](https://gitee.com/xjl12/sponsor)我哦！
