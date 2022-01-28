@@ -29,8 +29,9 @@
     > `mount /dev/block/dm-1 /vendor`    
     > `busybox vi /vendor/etc/fstab.mt6873`     
     > 修改第23行行尾附近`fileencryption`改为`encryptable`  
-    > 如果文件不存在，打开一片空白，执行：`umount /vendor ; mount /dev/block/dm-2 /vendor ; busybox vi /vendor/etc/fstab.mt6873`        
     > 以同样的方法修改/vendor/etc/fstab.emmc
+    >> 如果文件不存在，打开一片空白，执行：     
+           `umount /vendor ; mount /dev/block/dm-2 /vendor ; busybox vi /vendor/etc/fstab.mt6873`           
     >> 提示：VI编辑器具体使用请百度，按i进入编辑，编辑完成后按ESC退出编辑模式，再输入:wq回车保存退出   
 8. 重启至bootloader模式，输入命令：
    ```
