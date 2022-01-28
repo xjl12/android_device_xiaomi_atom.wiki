@@ -13,7 +13,7 @@
     > [MIUI开发版](https://bigota.d.miui.com/22.1.19/miui_ATOM_22.1.19_87c2a4d62e_11.0.zip)   
     >  [PixelExperience Plus 11 刷机包](https://github.com/xjl12/android_device_xiaomi_atom/releases)   
     > [OrangeFox](https://github.com/ymdzq/OFRP-device_xiaomi_bomb/releases)或其他可用的Android 11 TWRP Recovery 镜像  
-    > vbmeta 镜像
+    > vbmeta 镜像    
     > 本教程所有文件均备份至[百度网盘](https://pan.baidu.com/s/1m2kdz9o0fy03_m9y2QXsjA)（密码：juc8）
 3. 在Bootloader下刷入TWRP或者OrangeFox，同时电脑输入以下命令禁用vbmeta验证：
 
