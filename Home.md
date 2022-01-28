@@ -52,3 +52,18 @@
 * 若反复重启卡Redmi，请在Bootloader下禁用vbmeta验证
 * 若反复重启进Recovery，请禁用Data分区强制加密
 * SELinux为permissive模式
+
+## DSU包制作方法
+
+1. 下载MIUI开发版卡刷包，从中解压出system.new.dat.br、system.transfer.list、product.new.dat.br、product.transfer.list
+2. 运行以下命令
+```
+brotli -d system.new.dat.br
+brotli -d product.new.dat.br
+python sdat2img.py system.transfer.list system.new.dat system_root.img
+python sdat2img.py product.transfer.list product.new.dat product.img
+zip dsu.zip system_root.img product.img
+```
+
+## 郑重声明
+**本项目为免费项目，未组建任何QQ微信群聊，系统发布及讨论渠道为[GitHub](https://github.com/xjl12/android_device_xiaomi_atom/releases)以及[酷安](https://www.coolapk.com/u/597475)，如需在本系统基础上二次改造，请与我联系！(xiao-xjle@outlook.com)**
