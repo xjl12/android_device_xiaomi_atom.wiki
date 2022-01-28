@@ -19,7 +19,7 @@
    ```fastboot --disable-verity --disable-verification flash vbmeta vbmeta.img```
 
 4. 重启至Recovery模式，若Data分区已加密或不清楚状况则格式化Data分区，若未加密只需清除/data而无需清除/data/media
-5. 刷入MIUI开发版
+5. 刷入[MIUI开发版](https://bigota.d.miui.com/22.1.19/miui_ATOM_22.1.19_87c2a4d62e_11.0.zip)
 6. 刷入PixelExperience Plus 11刷机包 
 7. **禁用Data分区加密**（可选）
 8. 重启至bootloader模式，输入命令：
