@@ -25,7 +25,7 @@
     > 部分MIUI官改已经禁用了强制加密，无需此步    
     > 禁用Data加密的方法很多，下面只介绍其中一种     
     > Recovery下电脑连接手机，键入以下命令([橙狐Rec](https://github.com/ymdzq/OFRP-device_xiaomi_bomb/releases)测试通过)   
-    > `adb shell`
+    > `adb shell`    
     > `mount /dev/block/dm-1 /vendor`    
     > `busybox vi /vendor/etc/fstab.mt6873`     
     > 修改第23行行尾附近`fileencryption`改为`encryptable`   
