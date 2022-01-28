@@ -2,10 +2,15 @@
 
 ***
 
+## 感谢
+致敬本项目的[上游项目](https://github.com/Project-Cezanne/android_device_xiaomi_cezanne)中各位前辈的工作     
+感谢以下网友的[资助](https://gitee.com/xjl12/sponsor)😘
+> **宇
+
 ## 安装步骤
 1. 首先通过小米官方[解锁设备](https://www.miui.com/unlock/)
 2. 下载以下文件
-    > [MIUI开发版](https://bigota.d.miui.com/21.11.24/miui_ATOM_21.11.24_3189de73bc_11.0.zip)   
+    > [MIUI开发版](https://bigota.d.miui.com/22.1.19/miui_ATOM_22.1.19_87c2a4d62e_11.0.zip)   
     >  [PixelExperience Plus 11 刷机包](https://github.com/xjl12/android_device_xiaomi_atom/releases) 【[备用地址](https://pan.baidu.com/s/1m2kdz9o0fy03_m9y2QXsjA)（密码：juc8）】    
     > [OrangeFox](https://github.com/ymdzq/OFRP-device_xiaomi_bomb/releases)或其他可用的Android 11 TWRP Recovery 镜像  
     > vbmeta 镜像 
@@ -27,6 +32,10 @@
 
 升级无需清除数据，从上述第五步执行
 
+## 安装MIUI双系统
+
+下载dsu.zip至内置存储的根目录(/sdcard)，在开发者选项中点击DSU Loader即可.
+
 ## 正常工作
 指纹（支持息屏指纹和指纹支付）、VoLTE、自动亮度、WiFi、3.5mm耳机孔、5G SA、短信、通话、蓝牙
 
@@ -37,9 +46,8 @@
 * 部分特殊号码无法发送短信，如电信10001
 
 ## 注意事项
-* 默认桌面为[Lawnchair](https://github.com/LawnchairLauncher/lawnchair) 
+* 默认桌面为[Lawnchair](https://github.com/LawnchairLauncher/lawnchair)，使用其他桌面请安装相应桌面的Magisk模块
 * 若当前网络受限，建议开机设置时不要连接Wifi，选择在离线状态下完成设置
 * 若反复重启卡Redmi，请在Bootloader下禁用vbmeta验证
 * 若反复重启进Recovery，请禁用Data分区强制加密
-* 若发现WiFi等无法使用，建议使用OrangeFox刷入，开发板底包还请将miui-dev-permissive-boot.img刷写至Boot分区
 * SELinux为permissive模式
