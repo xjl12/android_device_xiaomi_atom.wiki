@@ -34,7 +34,7 @@
 
 ## 安装MIUI双系统
 
-下载dsu.zip至内置存储的根目录(/sdcard)，在开发者选项中点击DSU Loader即可.
+安装Magisk，下载或制作dsu.zip存放至内置存储的根目录(/sdcard/dsu.zip)，在开发者选项中点击DSU Loader即可安装官方MIUI开发版为第二系统.
 
 ## 正常工作
 指纹（支持息屏指纹和指纹支付）、VoLTE、自动亮度、WiFi、3.5mm耳机孔、5G SA、短信、通话、蓝牙
@@ -46,6 +46,7 @@
 * 部分特殊号码无法发送短信，如电信10001
 
 ## 注意事项
+* 相机可以使用[MIUI相机](https://camera.aeonax.com/)或Google相机，请自行搜索下载
 * 默认桌面为[Lawnchair](https://github.com/LawnchairLauncher/lawnchair)，使用其他桌面请安装相应桌面的Magisk模块
 * 若当前网络受限，建议开机设置时不要连接Wifi，选择在离线状态下完成设置
 * 若反复重启卡Redmi，请在Bootloader下禁用vbmeta验证
