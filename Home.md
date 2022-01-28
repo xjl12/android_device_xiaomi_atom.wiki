@@ -21,7 +21,14 @@
 4. 重启至Recovery模式，若Data分区已加密或不清楚状况则格式化Data分区，若未加密只需清除/data而无需清除/data/media
 5. 刷入[MIUI开发版](https://bigota.d.miui.com/22.1.19/miui_ATOM_22.1.19_87c2a4d62e_11.0.zip)
 6. 刷入PixelExperience Plus 11刷机包 
-7. **禁用Data分区加密**（可选）
+7. **禁用Data分区加密**（必须）     
+    > 禁用Data加密的方法很多，下面只介绍其中一种    
+    > Recovery下电脑连接手机，键入以下命令   
+    > `adb shell mount /dev/block/dm-1 /vendor`    
+    > `adb shell busybox vi /vendor/etc/fstab.mt6873`     
+    > 修改第23行行尾附近`fileencryption`改为`encryptable`   
+    > 以同样的方法修改/vendor/etc/fstab.emmc
+    >> 提示：VI编辑器具体使用请百度，按i进入编辑，编辑完成后按ESC退出编辑模式，再输入:wq回车保存退出   
 8. 重启至bootloader模式，输入命令：
    ```
    fastboot --disable-verity --disable-verification flash vbmeta vbmeta.img
@@ -50,6 +57,7 @@
 * 默认桌面为[Lawnchair](https://github.com/LawnchairLauncher/lawnchair)，使用其他桌面请安装相应桌面的Magisk模块
 * 若当前网络受限，建议开机设置时不要连接Wifi，选择在离线状态下完成设置
 * 若反复重启卡Redmi，请在Bootloader下禁用vbmeta验证
+* 若卡开机动画，请禁用Data强制加密
 * 若反复重启进Recovery，请禁用Data分区强制加密
 * SELinux为permissive模式
 
