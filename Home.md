@@ -22,8 +22,9 @@
 4. 重启至Recovery模式，若Data分区已加密或不清楚状况则格式化Data分区，若未加密只需清除/data而无需清除/data/media
 5. 刷入[MIUI开发版](https://bigota.d.miui.com/22.1.19/miui_ATOM_22.1.19_87c2a4d62e_11.0.zip)
 6. 刷入PixelExperience Plus 11刷机包 
-7. **禁用Data分区加密**（必须）     
-    > 部分MIUI官改已经禁用了强制加密，无需此步    
+7. **禁用Data分区加密**     
+    > 部分MIUI官改已经禁用了强制加密，无需此步      
+    > 也可以刷入我改好的镜像`super.img`           
     > 禁用Data加密的方法很多，下面只介绍其中一种     
     > Recovery下电脑连接手机，键入以下命令([橙狐Rec](https://github.com/ymdzq/OFRP-device_xiaomi_bomb/releases)测试通过)   
     > `adb shell`    
