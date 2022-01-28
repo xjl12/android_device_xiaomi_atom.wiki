@@ -5,7 +5,7 @@
 ## 感谢
 致敬本项目的[上游项目](https://github.com/Project-Cezanne/android_device_xiaomi_cezanne)中各位前辈的工作     
 感谢以下网友的[资助](https://gitee.com/xjl12/sponsor)😘
-> **宇
+> **宇     *.
 
 ## 安装步骤
 1. 首先通过小米官方[解锁设备](https://www.miui.com/unlock/)
