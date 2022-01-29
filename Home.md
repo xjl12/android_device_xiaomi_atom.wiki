@@ -8,7 +8,7 @@
 > **宇     *.
 
 ## 安装步骤
-1. 首先通过小米官方[解锁设备](https://www.miui.com/unlock/)
+1. 首先备份数据并通过小米官方[解锁设备](https://www.miui.com/unlock/)
 2. 下载以下文件
     > [MIUI开发版](https://bigota.d.miui.com/22.1.19/miui_ATOM_22.1.19_87c2a4d62e_11.0.zip)   
     >  [PixelExperience Plus 11 刷机包](https://github.com/xjl12/android_device_xiaomi_atom/releases)   
@@ -24,7 +24,7 @@
 6. 刷入PixelExperience Plus 11刷机包 
 7. **禁用Data分区加密**     
     > 部分MIUI官改已经禁用了强制加密，无需此步      
-    > 也可以刷入我改好的镜像`super.img`           
+    > 也可以刷入我改好的镜像`super.img`，bootloader下输入`fastboot flash super super.img`           
     > 禁用Data加密的方法很多，下面只介绍其中一种     
     > Recovery下电脑连接手机，键入以下命令([橙狐Rec](https://github.com/ymdzq/OFRP-device_xiaomi_bomb/releases)测试通过)   
     > `adb shell`    
@@ -47,7 +47,7 @@
 
 ## 安装MIUI双系统
 
-安装Magisk，下载或制作dsu.zip存放至内置存储的根目录(/sdcard/dsu.zip)，在开发者选项中点击DSU Loader即可安装官方MIUI开发版为第二系统.
+安装Magisk 23.0 ，下载或制作dsu.zip存放至内置存储的根目录(/sdcard/dsu.zip)，在开发者选项中点击DSU Loader即可安装官方MIUI开发版为第二系统.
 
 ## 正常工作
 指纹（支持息屏指纹和指纹支付）、VoLTE、自动亮度、WiFi、3.5mm耳机孔、5G SA、短信、通话、蓝牙
@@ -63,7 +63,7 @@
 * 默认桌面为[Lawnchair](https://github.com/LawnchairLauncher/lawnchair)，使用其他桌面请安装相应桌面的Magisk模块
 * 若当前网络受限，建议开机设置时不要连接Wifi，选择在离线状态下完成设置
 * 若反复重启卡Redmi，请在Bootloader下禁用vbmeta验证
-* 若卡开机动画，请禁用Data强制加密
+* 若卡开机动画，请禁用Data强制加密并格式化Data分区
 * 若反复重启进Recovery，请禁用Data分区强制加密
 * SELinux为permissive模式
 
@@ -78,6 +78,7 @@ python sdat2img.py system.transfer.list system.new.dat system_root.img
 python sdat2img.py product.transfer.list product.new.dat product.img
 zip dsu.zip system_root.img product.img
 ```
+> 注意：Magisk 24以上版本及未安装Magisk的用户在制作DSU包时，要将system_root.img 改名为system.img
 
 ## 郑重声明
-**本项目为免费项目，未组建任何QQ微信群聊，系统发布及讨论渠道为[GitHub](https://github.com/xjl12/android_device_xiaomi_atom/releases)以及[酷安](https://www.coolapk.com/u/597475)，如需在本系统基础上二次改造，请与我联系！(xiao-xjle@outlook.com)**
+**刷机有风险，由此造成的损失与作者无关。本项目为免费项目，未组建任何QQ微信群聊，系统发布及讨论渠道为[GitHub](https://github.com/xjl12/android_device_xiaomi_atom/releases)以及[酷安](https://www.coolapk.com/u/597475)，如需在本系统基础上二次改造，请与我联系！(xiao-xjle@outlook.com)**
