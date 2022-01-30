@@ -7,7 +7,14 @@
 感谢以下网友的[资助](https://gitee.com/xjl12/sponsor)😘
 > **宇     *.
 
-## 安装步骤
+## 线刷安装步骤
+1. 首先备份数据并通过小米官方[解锁设备](https://www.miui.com/unlock/)     
+2. 刷入MIUI开发板底包（[推荐版本](https://bigota.d.miui.com/22.1.19/miui_ATOM_22.1.19_87c2a4d62e_11.0.zip)）    
+3. [下载](https://pan.baidu.com/s/1m2kdz9o0fy03_m9y2QXsjA)`PEP11_1.4_线刷包.7z`（密码：juc8）     
+4. 解压并核对MD5，运行flash.bat（请确保您的电脑装有fastboot 30.0以上版本）
+5. 按照提示一步步操作即可
+
+## 卡刷安装步骤
 1. 首先备份数据并通过小米官方[解锁设备](https://www.miui.com/unlock/)
 2. 下载以下文件
     > [MIUI开发版](https://bigota.d.miui.com/22.1.19/miui_ATOM_22.1.19_87c2a4d62e_11.0.zip)   
