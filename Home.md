@@ -74,6 +74,13 @@
 * 若反复重启进Recovery，请禁用Data分区强制加密
 * SELinux为permissive模式
 
+## 安装部分MIUI优质软件
+* 首先安装Magisk模块[MiuiCore](https://github.com/reiryuki/Miui-Core-Magisk-Module)
+* [MIUI相机](https://www.pling.com/p/1321115#files-panel)
+* [MIUI桌面](https://github.com/reiryuki/Miui-Home-Magisk-Module)
+* [MIUI相册](https://github.com/reiryuki/Miui-Gallery-Magisk-Module)
+* [MIUI录屏](https://github.com/reiryuki/Miui-Screen-Recorder-Magisk-Module)
+
 ## DSU包制作方法
 
 1. 下载MIUI开发版卡刷包，从中解压出system.new.dat.br、system.transfer.list、product.new.dat.br、product.transfer.list
