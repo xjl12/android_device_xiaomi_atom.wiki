@@ -4,6 +4,6 @@
 /sdcard/dsu.zip
 
 在PEP1.4系统开发者选项中点击DSU Loader即可。
-MIUI开发版及其他类原生系统输入以下命令重启也可：
+MIUI开发版及其他类原生系统输入以下命后再打开DSU Loader也可：
 
 `adb shell setprop persist.sys.fflag.override.settings_dynamic_system.list https://xjl12.github.io/android_device_xiaomi_atom/gsi-src-local.json`
