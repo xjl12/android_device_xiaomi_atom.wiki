@@ -4,8 +4,12 @@
 
 ## 感谢
 致敬本项目的[上游项目](https://github.com/Project-Cezanne/android_device_xiaomi_cezanne)中各位前辈的工作     
-感谢以下网友的[资助](https://gitee.com/xjl12/sponsor)😘
-> **宇     *.
+感谢以下网友的[资助](https://xjl12.gitee.io)😘
+| 支付宝 | 微信  |
+| --- | --- |
+|  **宇  |  C*. |
+|  **芳  |  A*l |
+
 
 ## 线刷安装步骤
 1. 首先备份数据并通过小米官方[解锁设备](https://www.miui.com/unlock/)     
