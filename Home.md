@@ -18,7 +18,7 @@
     >  [刷机包](https://github.com/xjl12/android_device_xiaomi_atom/releases)   
     > [OrangeFox](https://github.com/ymdzq/OFRP-device_xiaomi_bomb/releases)或其他可用的Android 11 TWRP Recovery 镜像  
     > vbmeta 镜像    
-    > [百度网盘](https://pan.baidu.com/s/1z4lBBNVvYPMRvRpqe-eJVg)（密码：atom）
+    > [百度网盘](https://pan.baidu.com/s/1z4lBBNVvYPMRvRpqe-eJVg)（密码：atom）            
     > [阿里云盘](https://www.aliyundrive.com/s/Kx8Cu1LLoCh)（密码：v85l，文件需要转换后才能用）
 3. 重启至Recovery模式，若Data分区已加密或不清楚状况则格式化Data分区，若未加密只需清除/data而无需清除/data/media
 4. 刷入MIUI开发版22.1.19（推荐使用同版本的官改）
