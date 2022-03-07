@@ -3,7 +3,9 @@
 ***
 
 ## 感谢
-致敬本项目的[上游项目](https://github.com/Project-Cezanne/android_device_xiaomi_cezanne)中各位前辈的工作     
+致敬本项目的[上游项目](https://github.com/Project-Cezanne/android_device_xiaomi_cezanne)中各位前辈的工作
+
+![赞助方式](https://xjl12.gitee.io/shou_kuang_ma_1.jpg)
 感谢以下网友的[**资助**](https://xjl12.gitee.io)😘
 | 支付宝 | 微信  |
 | --- | --- |
@@ -29,9 +31,10 @@
     > Recovery下电脑连接手机，键入以下命令([橙狐Rec](https://github.com/ymdzq/OFRP-device_xiaomi_bomb/releases)测试通过)   
     > `adb shell`    
     > `mount /dev/block/dm-1 /vendor`    
-    > `busybox vi /vendor/etc/fstab.mt6873`     
+    > `busybox vi /vendor/etc/fstab.mt6873`
     > 修改第23行行尾附近`fileencryption`改为`encryptable`  
     > 以同样的方法修改/vendor/etc/fstab.emmc
+    > 如果空间不够可以运行：`rm -r /vendor/data-app`
     >> 如果文件不存在，打开一片空白，执行：     
            `umount /vendor ; mount /dev/block/dm-2 /vendor ; busybox vi /vendor/etc/fstab.mt6873`           
     >> 提示：VI编辑器具体使用请百度，按i进入编辑，编辑完成后按ESC退出编辑模式，再输入:wq回车保存退出   
@@ -43,22 +46,21 @@
 
 ## 升级步骤
 
-升级无需清除数据，从上述第五步执行
+从Octavi 12升级无需清除数据，从上述第五步执行
 
 ## 安装MIUI双系统
 
-安装Magisk 23.0 ，下载或制作dsu.zip存放至内置存储的根目录(/sdcard/dsu.zip)，在开发者选项中点击DSU Loader即可安装官方MIUI开发版为第二系统.
+下载或制作dsu.zip存放至内置存储的根目录(/sdcard/dsu.zip)，在开发者选项中点击DSU Loader即可安装官方MIUI开发版为第二系统（默认Data大小8G）.
 
 ## 正常工作
-指纹、VoLTE、自动亮度、WiFi、3.5mm耳机孔、5G SA、短信、通话、蓝牙
+指纹（指纹支付、解锁和息屏指纹）、VoLTE、自动亮度、WiFi、3.5mm耳机孔、5G SA、短信、通话、蓝牙
 
 ##  已知问题
 * 相机后置摄像头最高像素12MP且后置摄像头录像模式噪点严重
-* 指纹支付界面需要手动调节到最高亮度
 * 系统自带录屏功能异常
 
 ## 注意事项
-* 相机可以使用[MIUI相机](https://camera.aeonax.com/)或Google相机，请自行搜索下载
+* 相机可以使用Google相机，请自行搜索下载
 * 默认桌面为[Lawnchair](https://github.com/LawnchairLauncher/lawnchair)，使用其他桌面请安装相应桌面的Magisk模块
 * 若反复重启卡Redmi，请在Bootloader下禁用vbmeta验证
 * 若卡开机动画，请禁用Data强制加密并格式化Data分区
@@ -67,7 +69,6 @@
 
 ## 安装部分MIUI优质软件
 * 首先安装Magisk模块[MiuiCore](https://github.com/reiryuki/Miui-Core-Magisk-Module)
-* [MIUI相机](https://www.pling.com/p/1321115#files-panel)
 * [MIUI桌面](https://github.com/reiryuki/Miui-Home-Magisk-Module)
 * [MIUI相册](https://github.com/reiryuki/Miui-Gallery-Magisk-Module)
 * [MIUI录屏](https://github.com/reiryuki/Miui-Screen-Recorder-Magisk-Module)
