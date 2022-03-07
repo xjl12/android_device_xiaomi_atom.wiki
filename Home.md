@@ -44,7 +44,7 @@
    fastboot reboot
    ```
 ## Redmi 10X Pro (bomb)
-理论上可以安装到Pro机型，但未经实际测试
+理论上可以安装到Pro机型，但未经实际测试，
 注意底包选择Pro的[MIUI-22.1.19](https://bigota.d.miui.com/22.1.19/miui_BOMB_22.1.19_2f7ea53a62_11.0.zip)或对应版本的官改
 刷完所有包后，最后再补上`bomb-xjl12-patched.img`至boot重启即可
 
